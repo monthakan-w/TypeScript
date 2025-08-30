@@ -1,10 +1,3 @@
-// สร้างคลาส Student
-// Student มีข้อมูล(property): studentID, name, Course[ ]   (1 คนมีหลายรายวิชา) 
-// Student มีข้อมูล(property): studentID, name, Course[ ]   (1 คนมีหลายรายวิชา) 
-// สร้าง Constructor ของทั้ง 2 Class 
-// ใน Student มี method การทำงาน 
-//  - addCourse: เพิ่มรายวิชาใหม่เข้าไปใน Array 
-//  - getAverage: คำนวณเกรดเฉลี่ยรวม 
 // การทำงานหลัก  
 //  - ให้กำหนดข้อมูลนักศึกษา 3 คน คนละ 4 รายวิชา 
 //  - แสดงผลข้อมูลของนักศึกษาทุกคน พร้อมทั้งเกรดเฉลี่ย 
@@ -18,19 +11,19 @@ import { Course } from './course';
 
 // สร้างข้อมูลนักศึกษา 3 คน คนละ 4 รายวิชา
 const students: Student[] = [   
-    new Student(1, "John Doe", [       
+    new Student(1, "Woon", [       
         new Course("C101", "Mathematics", 85),       
         new Course("C102", "Physics", 90),       
         new Course("C103", "Chemistry", 78),       
         new Course("C104", "Biology", 88)   
     ]),   
-    new Student(2, "Jane Smith", [       
+    new Student(2, "First", [       
         new Course("C101", "Mathematics", 92),       
         new Course("C102", "Physics", 81),       
         new Course("C103", "Chemistry", 79),       
         new Course("C104", "Biology", 95)   
     ]),   
-    new Student(3, "Mike Johnson", [       
+    new Student(3, "Max", [       
         new Course("C101", "Mathematics", 76),       
         new Course("C102", "Physics", 85),       
         new Course("C103", "Chemistry", 89),       
@@ -61,4 +54,6 @@ students[2].addCourse(new Course("C105", "English", 84));
 // แสดงผลข้อมูลนักศึกษาทุกคน พร้อมทั้งเกรดเฉลี่ย หลังเพิ่มรายวิชา
 console.log("Updated Student Information and Average Grades after adding a course:");
 displayStudentsInfo(students);
+
+
 
